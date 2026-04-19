@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>自己紹介</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background: #f0f4f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 48px 56px;
+      max-width: 480px;
+      width: 90%;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #6c63ff, #48cae4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      font-size: 40px;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      color: #1a1a2e;
+      margin-bottom: 12px;
+    }
+
+    .message {
+      font-size: 1rem;
+      color: #555;
+      line-height: 1.7;
+      margin-bottom: 32px;
+      padding: 16px;
+      background: #f8f9ff;
+      border-left: 4px solid #6c63ff;
+      border-radius: 0 8px 8px 0;
+      text-align: left;
+    }
+
+    h2 {
+      font-size: 1rem;
+      color: #6c63ff;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 16px;
+    }
+
+    .hobbies {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .hobby-tag {
+      background: #eef0ff;
+      color: #6c63ff;
+      padding: 8px 18px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">👤</div>
+
+    <h1>山田 太郎</h1>
+
+    <p class="message">
+      はじめまして！Web開発と新しい技術を学ぶことが大好きなエンジニアです。
+      どうぞよろしくお願いします。
+    </p>
+
+    <h2>趣味</h2>
+    <div class="hobbies">
+      <span class="hobby-tag">読書</span>
+      <span class="hobby-tag">プログラミング</span>
+      <span class="hobby-tag">料理</span>
+      <span class="hobby-tag">ハイキング</span>
+    </div>
+  </div>
+</body>
+</html>
